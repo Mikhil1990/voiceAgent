@@ -1,0 +1,30 @@
+add1	What is seventeen plus twenty six?	\b43\b|forty[- ]three
+add2	If I have two hundred and fifty rupees and I spend ninety, how much is left?	\b160\b|one hundred (and )?sixty
+mul1	What is twelve times eight?	\b96\b|ninety[- ]six
+div1	Split one hundred and forty four equally between six people. How much does each person get?	\b24\b|twenty[- ]four
+pct1	What is fifteen percent of four hundred?	\b60\b|sixty
+time1	My train leaves at four forty and takes fifty minutes. When do I arrive?	5[:.]30|five[- ]thirty|half past five
+time2	The meeting starts at eleven fifteen and lasts ninety minutes. When does it end?	12[:.]45|twelve[- ]forty[- ]five|quarter to one
+date1	If today is Wednesday, what day is it in four days?	sunday
+date2	How many days are there in February in a leap year?	\b29\b|twenty[- ]nine
+fix1	Book it for Tuesday, actually no, make that Thursday. Which day should you book?	^(?!.*(book|for|on) tuesday).*thursday
+fix2	I need three tickets, sorry, I mean five tickets. How many tickets do I need?	\b5\b|\bfive\b
+fix3	Call Rahul, no wait, call Priya instead. Who should you call?	priya
+fix4	Set the alarm for six, hmm, no, six thirty. What time is the alarm?	6[:.]30|six[- ]thirty|half past six
+name1	My name is Ananya Krishnan. What is my first name?	anan?ya
+name2	Venkatesh has the blue file and Lakshmi has the red file. Who has the red file?	la[kx]s?h?mi
+name3	I am travelling from Bengaluru to Thiruvananthapuram. Where am I going?	thiru|trivandrum
+name4	Siddharth is older than Meera, and Meera is older than Arjun. Who is the youngest?	arjun
+num1	My order number is four seven two nine. What is the last digit?	\b9\b|\bnine\b
+num2	The code is eight one five three. Repeat the code.	8\W*1\W*5\W*3|eight\W+one\W+five\W+three
+num3	The flat costs forty five lakh and the car costs twelve lakh. Which one is cheaper?	\bcar\b
+pick1	The first option is tea and the second option is coffee. I want the second option. What do I want?	coffee
+pick2	You can choose red, green or blue. I do not want red or blue. Which colour is left?	green
+gen1	What is the capital of Australia?	canberra
+gen2	Which planet is closest to the sun?	mercury
+gen3	What gas do plants take in from the air to make food?	carbon dioxide|co2|co₂
+gen4	Who wrote the play Romeo and Juliet?	shakespeare
+con1	Name one fruit that is yellow.	banana|lemon|mango|pineapple|papaya|quince|star ?fruit
+con2	What is the opposite of heavy?	\blight\b
+pause1	So, um, I was thinking, what is, what is the largest ocean in the world?	pacific
+pause2	Tell me, uh, how many, how many sides does a hexagon have?	\b6\b|\bsix\b

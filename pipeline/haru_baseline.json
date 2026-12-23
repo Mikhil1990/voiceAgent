@@ -1,0 +1,134 @@
+[
+ {
+  "conv": "conv_cb37687ec915",
+  "seconds": 240,
+  "human (speaker a)": {
+   "user_turns": 19,
+   "answered_%": 79,
+   "latency_p50_s": 1.2,
+   "latency_p90_s": 3.34,
+   "backchannels_per_min": 1.25,
+   "long_overlaps_per_min": 1.75,
+   "model_talk_%": 47
+  },
+  "Haru-4B": {
+   "user_turns": 19,
+   "answered_%": 53,
+   "latency_p50_s": 1.28,
+   "latency_p90_s": 3.13,
+   "backchannels_per_min": 1.0,
+   "long_overlaps_per_min": 2.5,
+   "model_talk_%": 56
+  },
+  "always silent": {
+   "user_turns": 19,
+   "answered_%": 0,
+   "latency_p50_s": null,
+   "latency_p90_s": null,
+   "backchannels_per_min": 0.0,
+   "long_overlaps_per_min": 0.0,
+   "model_talk_%": 0
+  },
+  "rule (reply 0.7 s after pause)": {
+   "user_turns": 19,
+   "answered_%": 100,
+   "latency_p50_s": 0.7,
+   "latency_p90_s": 0.7,
+   "backchannels_per_min": 0.0,
+   "long_overlaps_per_min": 0.0,
+   "model_talk_%": 16
+  },
+  "haru_info": {
+   "frames_with_text": 488,
+   "ms_per_frame_p50": 35.6
+  }
+ },
+ {
+  "conv": "conv_d4005da6db98",
+  "seconds": 240,
+  "human (speaker a)": {
+   "user_turns": 14,
+   "answered_%": 14,
+   "latency_p50_s": 2.22,
+   "latency_p90_s": 3.28,
+   "backchannels_per_min": 1.0,
+   "long_overlaps_per_min": 0.25,
+   "model_talk_%": 4
+  },
+  "Haru-4B": {
+   "user_turns": 14,
+   "answered_%": 86,
+   "latency_p50_s": 0.62,
+   "latency_p90_s": 2.16,
+   "backchannels_per_min": 8.0,
+   "long_overlaps_per_min": 9.0,
+   "model_talk_%": 66
+  },
+  "always silent": {
+   "user_turns": 14,
+   "answered_%": 0,
+   "latency_p50_s": null,
+   "latency_p90_s": null,
+   "backchannels_per_min": 0.0,
+   "long_overlaps_per_min": 0.0,
+   "model_talk_%": 0
+  },
+  "rule (reply 0.7 s after pause)": {
+   "user_turns": 14,
+   "answered_%": 100,
+   "latency_p50_s": 0.7,
+   "latency_p90_s": 0.7,
+   "backchannels_per_min": 0.0,
+   "long_overlaps_per_min": 0.0,
+   "model_talk_%": 12
+  },
+  "haru_info": {
+   "frames_with_text": 734,
+   "ms_per_frame_p50": 35.7
+  }
+ },
+ {
+  "conv": "conv_e11edcca8521",
+  "seconds": 240,
+  "human (speaker a)": {
+   "user_turns": 17,
+   "answered_%": 53,
+   "latency_p50_s": 0.64,
+   "latency_p90_s": 3.13,
+   "backchannels_per_min": 1.5,
+   "long_overlaps_per_min": 3.0,
+   "model_talk_%": 43
+  },
+  "Haru-4B": {
+   "user_turns": 17,
+   "answered_%": 88,
+   "latency_p50_s": 0.82,
+   "latency_p90_s": 3.95,
+   "backchannels_per_min": 4.25,
+   "long_overlaps_per_min": 7.25,
+   "model_talk_%": 61
+  },
+  "always silent": {
+   "user_turns": 17,
+   "answered_%": 0,
+   "latency_p50_s": null,
+   "latency_p90_s": null,
+   "backchannels_per_min": 0.0,
+   "long_overlaps_per_min": 0.0,
+   "model_talk_%": 0
+  },
+  "rule (reply 0.7 s after pause)": {
+   "user_turns": 17,
+   "answered_%": 100,
+   "latency_p50_s": 0.7,
+   "latency_p90_s": 0.7,
+   "backchannels_per_min": 0.0,
+   "long_overlaps_per_min": 0.0,
+   "model_talk_%": 14
+  },
+  "haru_info": {
+   "frames_with_text": 601,
+   "ms_per_frame_p50": 35.8
+  }
+ }
+]

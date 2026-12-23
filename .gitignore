@@ -1,0 +1,16 @@
+# large or licensed files: download or build them again (see README)
+/data/
+/models/
+/third_party/
+/checks/clips/
+/checks/results.json
+/checks/server.log
+/gate1/gate1
+
+# local files
+/.venv/
+/.claude/
+/.codebase-memory/
+/NEXT_SESSION_PROMPT*.md
+__pycache__/
+.env

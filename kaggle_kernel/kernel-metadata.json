@@ -1,0 +1,3 @@
+{"id": "mikhilshetty/voice-duplex-smoke", "title": "voice duplex smoke", "code_file": "kaggle_run.py", "language": "python",
+ "kernel_type": "script", "is_private": "true", "enable_gpu": "true", "enable_tpu": "false", "enable_internet": "true",
+ "machine_shape": "", "dataset_sources": ["mikhilshetty/voice-duplex-pack"], "competition_sources": [], "kernel_sources": [], "model_sources": []}
