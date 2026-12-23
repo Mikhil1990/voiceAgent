@@ -4,7 +4,7 @@ An experiment: teach **Inkling 2 Mini** (a mixture-of-experts language model wit
 
 Every 133 ms, the user's audio is added to the model's text input. The model then predicts one token: stay silent (`PAD`), start to speak (`EOP`), or a word piece. The design follows [Haru](https://github.com/higurashi-ai/Haru).
 
-**Status: research, not a working voice agent.** The speed test passed on one RTX 5060 Ti 16 GB. It is not yet proven that the trained model uses the user's audio.
+**Status: research, not a working voice agent.** The speed test passed on one RTX 5060 Ti 16 GB. In a first training test (run 8), the model used the user's audio on conversations it had never seen: real audio beat swapped audio by 0.117 (95% interval 0.100 to 0.138, pass line 0.05). Good turn-taking is not shown yet.
 
 ## Start here
 

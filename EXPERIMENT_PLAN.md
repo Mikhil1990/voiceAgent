@@ -330,7 +330,7 @@ Page with pictures: `docs/fusion.html`. "Tiny" = the small random-weight Inkling
 
 **New finding, label layout (MEASURED):** in 6 minutes of Haru output, 0 of 601 word pieces came directly after a `PAD`. Haru writes a phrase in one run after `EOP`, then `PAD` while the voice finishes. Our labels put `PAD` between words (187 times in the same clips). This makes `silent_acc` >= 0.98 a test of speaking speed. Decide on the layout before the full training. It does not block the next experiment.
 
-**Next experiment (approved by you on 23 Dec 2026. Running as Kaggle version 8, "run 8", started 04:24):**
+**Next experiment (approved by you on 23 Dec 2026. Done as Kaggle version 8, "run 8". It passed, see the result below):**
 - Changes: train on the 12 train conversations with random windows, 350 updates x 2 windows of 1,024. Keep the learning rates of run 7 (1e-4 / 3e-5, decay to 0), the loss weights and the fusion. Add the real / swapped audio test above on the 4 held-out conversations, and log ce per class.
 - Time: about 2 hours on free Kaggle (ESTIMATE: 350 x 16 s, two tests of about 10 minutes, loading).
 - **Pass:** gap >= 0.05, and the 95% interval over windows is above 0. The text of unseen conversations cannot be memorized, so only the audio can make this gap.
@@ -339,6 +339,8 @@ Page with pictures: `docs/fusion.html`. "Tiny" = the small random-weight Inkling
 - Gap near 0 and ce does not fall: the settings or the 4-bit float16 base are the problem.
 
 **Not checked:** the real Inkling with swapped audio, llama.cpp against training with numbers, float16 effects, listening by ear, label timing in the other 15 conversations. Haru's layout was seen in its output, its training labels are not public.
+
+**Run 8 result (MEASURED, collected 24 Dec 2026): PASS.** Held-out conversations, 136 windows, step 350: gap 0.117 (95% 0.100 to 0.138). ce real 1.153, swapped 1.200. AUC real 0.670, swapped 0.553. Halfway test: gap 0.129. Adapter: `data/kaggle_out/run8/out_audio/`. By the rule above the next gate is 2b; no further run is approved.
 
 ## 12. Order of work
 
