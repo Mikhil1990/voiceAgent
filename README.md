@@ -45,3 +45,7 @@ python pipeline/train.py --mode tiny --seq 1024 --batch 1 --accum 2 --steps 350 
 ## Credits
 
 `docs/fusion.html` contains a short transcript excerpt from the Open Yap 1K sample (CC-BY-4.0, The Agentic Data Company). Do not try to identify the speakers or clone their voices.
+
+## License
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md). Noncommercial use only; commercial use needs written permission. Third-party code, data and models keep their own licenses.
